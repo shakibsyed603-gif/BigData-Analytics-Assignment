@@ -1,0 +1,144 @@
+
+========== CREATE HOURLY BUCKETS ==========
+Total hourly buckets created: 4
+
+========== STORED HOURLY BUCKETS ==========
+{
+  _id: ObjectId('6b12ef77fa1d4027f9112edc'),
+  sensorId: 'SENSOR_01',
+  bucketStart: ISODate('2026-12-04T09:00:00.000Z'),
+  bucketEnd: ISODate('2026-12-04T10:00:00.000Z'),
+  count: 3,
+  readings: [
+    {
+      timestamp: ISODate('2026-12-04T09:00:00.000Z'),
+      temperature: 28.5,
+      humidity: 60
+    },
+    {
+      timestamp: ISODate('2026-12-04T09:15:00.000Z'),
+      temperature: 29,
+      humidity: 62
+    },
+    {
+      timestamp: ISODate('2026-12-04T09:30:00.000Z'),
+      temperature: 31.5,
+      humidity: 65
+    }
+  ]
+}
+{
+  _id: ObjectId('6b12ef77fa1d4027f9112edd'),
+  sensorId: 'SENSOR_01',
+  bucketStart: ISODate('2026-12-04T10:00:00.000Z'),
+  bucketEnd: ISODate('2026-12-04T11:00:00.000Z'),
+  count: 2,
+  readings: [
+    {
+      timestamp: ISODate('2026-12-04T10:00:00.000Z'),
+      temperature: 33,
+      humidity: 68
+    },
+    {
+      timestamp: ISODate('2026-12-04T10:15:00.000Z'),
+      temperature: 34.5,
+      humidity: 70
+    }
+  ]
+}
+{
+  _id: ObjectId('6b12ef77fa1d4027f9112ede'),
+  sensorId: 'SENSOR_02',
+  bucketStart: ISODate('2026-12-04T09:00:00.000Z'),
+  bucketEnd: ISODate('2026-12-04T10:00:00.000Z'),
+  count: 3,
+  readings: [
+    {
+      timestamp: ISODate('2026-12-04T09:00:00.000Z'),
+      temperature: 26,
+      humidity: 55
+    },
+    {
+      timestamp: ISODate('2026-12-04T09:15:00.000Z'),
+      temperature: 27.5,
+      humidity: 58
+    },
+    {
+      timestamp: ISODate('2026-12-04T09:30:00.000Z'),
+      temperature: 28,
+      humidity: 60
+    }
+  ]
+}
+{
+  _id: ObjectId('6b12ef77fa1d4027f9112edf'),
+  sensorId: 'SENSOR_02',
+  bucketStart: ISODate('2026-12-04T10:00:00.000Z'),
+  bucketEnd: ISODate('2026-12-04T11:00:00.000Z'),
+  count: 2,
+  readings: [
+    {
+      timestamp: ISODate('2026-12-04T10:00:00.000Z'),
+      temperature: 30,
+      humidity: 63
+    },
+    {
+      timestamp: ISODate('2026-12-04T10:15:00.000Z'),
+      temperature: 32,
+      humidity: 65
+    }
+  ]
+}
+
+========== CREATE COMPOUND INDEX ==========
+sensorId_1_bucketStart_-1
+
+========== HOURLY SENSOR ANALYTICS ==========
+{
+  totalReadings: 3,
+  maximumTemperature: 31.5,
+  sensorId: 'SENSOR_01',
+  hour: ISODate('2026-12-04T09:00:00.000Z'),
+  averageTemperature: 29.67,
+  averageHumidity: 62.33
+}
+{
+  totalReadings: 2,
+  maximumTemperature: 34.5,
+  sensorId: 'SENSOR_01',
+  hour: ISODate('2026-12-04T10:00:00.000Z'),
+  averageTemperature: 33.75,
+  averageHumidity: 69
+}
+{
+  totalReadings: 3,
+  maximumTemperature: 28,
+  sensorId: 'SENSOR_02',
+  hour: ISODate('2026-12-04T09:00:00.000Z'),
+  averageTemperature: 27.17,
+  averageHumidity: 57.67
+}
+{
+  totalReadings: 2,
+  maximumTemperature: 32,
+  sensorId: 'SENSOR_02',
+  hour: ISODate('2026-12-04T10:00:00.000Z'),
+  averageTemperature: 31,
+  averageHumidity: 64
+}
+
+========== HIGH TEMPERATURE ALERTS (ABOVE 32 C) ==========
+{
+  sensorId: 'SENSOR_01',
+  timestamp: ISODate('2026-12-04T10:00:00.000Z'),
+  temperature: 33,
+  alert: 'HIGH TEMPERATURE'
+}
+{
+  sensorId: 'SENSOR_01',
+  timestamp: ISODate('2026-12-04T10:15:00.000Z'),
+  temperature: 34.5,
+  alert: 'HIGH TEMPERATURE'
+}
+
+IoT Telemetry project completed successfully.

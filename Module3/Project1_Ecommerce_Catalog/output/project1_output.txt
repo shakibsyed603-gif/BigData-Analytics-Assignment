@@ -1,0 +1,179 @@
+
+========== INSERT PRODUCTS ==========
+Total products inserted: 5
+
+========== ALL PRODUCTS ==========
+{
+  _id: 1,
+  name: 'Laptop',
+  category: 'Electronics',
+  price: 65000,
+  brand: 'Dell',
+  specifications: {
+    processor: 'Intel i5',
+    ram: '16GB',
+    storage: '512GB SSD'
+  }
+}
+{
+  _id: 2,
+  name: 'Smartphone',
+  category: 'Electronics',
+  price: 25000,
+  brand: 'Samsung',
+  specifications: {
+    display: 'AMOLED',
+    battery: '5000mAh',
+    camera: '50MP'
+  }
+}
+{
+  _id: 3,
+  name: 'Office Chair',
+  category: 'Furniture',
+  price: 8500,
+  brand: 'Green Soul',
+  material: 'Mesh',
+  features: [
+    'Adjustable',
+    'Ergonomic'
+  ]
+}
+{
+  _id: 4,
+  name: 'Study Table',
+  category: 'Furniture',
+  price: 12000,
+  brand: 'WoodCraft',
+  material: 'Engineered Wood',
+  dimensions: '120x60 cm'
+}
+{
+  _id: 5,
+  name: 'Headphones',
+  category: 'Electronics',
+  price: 3500,
+  brand: 'Sony',
+  specifications: {
+    type: 'Wireless',
+    battery: '30 hours',
+    noiseCancellation: true
+  }
+}
+
+========== POLYMORPHIC SCHEMA ==========
+{
+  name: 'Laptop',
+  category: 'Electronics',
+  specifications: {
+    processor: 'Intel i5',
+    ram: '16GB',
+    storage: '512GB SSD'
+  }
+}
+{
+  name: 'Smartphone',
+  category: 'Electronics',
+  specifications: {
+    display: 'AMOLED',
+    battery: '5000mAh',
+    camera: '50MP'
+  }
+}
+{
+  name: 'Office Chair',
+  category: 'Furniture',
+  material: 'Mesh',
+  features: [
+    'Adjustable',
+    'Ergonomic'
+  ]
+}
+{
+  name: 'Study Table',
+  category: 'Furniture',
+  material: 'Engineered Wood'
+}
+{
+  name: 'Headphones',
+  category: 'Electronics',
+  specifications: {
+    type: 'Wireless',
+    battery: '30 hours',
+    noiseCancellation: true
+  }
+}
+
+========== COMPOUND INDEX ==========
+category_1_price_-1
+
+========== WILDCARD INDEX ==========
+specifications.$**_1
+
+========== INDEX INFORMATION ==========
+{
+  v: 2,
+  key: {
+    _id: 1
+  },
+  name: '_id_'
+}
+{
+  v: 2,
+  key: {
+    category: 1,
+    price: -1
+  },
+  name: 'category_1_price_-1'
+}
+{
+  v: 2,
+  key: {
+    'specifications.$**': 1
+  },
+  name: 'specifications.$**_1'
+}
+
+========== ELECTRONICS ABOVE 20000 ==========
+{
+  _id: 1,
+  name: 'Laptop',
+  category: 'Electronics',
+  price: 65000,
+  brand: 'Dell',
+  specifications: {
+    processor: 'Intel i5',
+    ram: '16GB',
+    storage: '512GB SSD'
+  }
+}
+{
+  _id: 2,
+  name: 'Smartphone',
+  category: 'Electronics',
+  price: 25000,
+  brand: 'Samsung',
+  specifications: {
+    display: 'AMOLED',
+    battery: '5000mAh',
+    camera: '50MP'
+  }
+}
+
+========== CATEGORY-WISE AGGREGATION ==========
+{
+  totalProducts: 3,
+  minimumPrice: 3500,
+  maximumPrice: 65000,
+  category: 'Electronics',
+  averagePrice: 31166.67
+}
+{
+  totalProducts: 2,
+  minimumPrice: 8500,
+  maximumPrice: 12000,
+  category: 'Furniture',
+  averagePrice: 10250
+}
+
+Ecommerce Catalog project completed successfully.

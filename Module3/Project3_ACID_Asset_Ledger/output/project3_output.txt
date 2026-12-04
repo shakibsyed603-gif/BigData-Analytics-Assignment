@@ -1,0 +1,39 @@
+=======================================================
+ACID ASSET LEDGER
+=======================================================
+Sample accounts initialized successfully.
+
+INITIAL BALANCES
+
+ACCOUNT BALANCES
+---------------------------------------------
+ACC001 | Alice | Balance: 10000.00
+ACC002 | Bob | Balance: 5000.00
+
+TEST 1: SUCCESSFUL ASSET TRANSFER
+Transfer of 2000.00 completed successfully.
+
+BALANCES AFTER SUCCESSFUL TRANSFER
+
+ACCOUNT BALANCES
+---------------------------------------------
+ACC001 | Alice | Balance: 8000.00
+ACC002 | Bob | Balance: 7000.00
+
+TEST 2: TRANSACTION ROLLBACK
+Attempting to transfer 20000.00 from Alice.
+Transaction failed: Insufficient balance.
+Transaction rolled back. No changes committed.
+
+BALANCES AFTER FAILED TRANSACTION
+
+ACCOUNT BALANCES
+---------------------------------------------
+ACC001 | Alice | Balance: 8000.00
+ACC002 | Bob | Balance: 7000.00
+
+TRANSACTION AUDIT LOG
+---------------------------------------------
+ACC001 -> ACC002 | Amount: 2000.00 | Status: SUCCESS
+
+ACID ASSET LEDGER EXECUTION COMPLETED.

@@ -1,0 +1,122 @@
+
+========== INSERT STUDENTS ==========
+Total students inserted: 6
+
+========== ALL STUDENTS ==========
+{
+  _id: 1,
+  name: 'Arjun',
+  department: 'CSE',
+  marks: 92
+}
+{
+  _id: 2,
+  name: 'Priya',
+  department: 'ISE',
+  marks: 85
+}
+{
+  _id: 3,
+  name: 'Rahul',
+  department: 'CSE',
+  marks: 76
+}
+{
+  _id: 4,
+  name: 'Sneha',
+  department: 'ECE',
+  marks: 95
+}
+{
+  _id: 5,
+  name: 'Kiran',
+  department: 'ISE',
+  marks: 68
+}
+{
+  _id: 6,
+  name: 'Divya',
+  department: 'CSE',
+  marks: 88
+}
+
+========== STUDENTS SCORING ABOVE 80 ==========
+{
+  name: 'Sneha',
+  department: 'ECE',
+  marks: 95
+}
+{
+  name: 'Arjun',
+  department: 'CSE',
+  marks: 92
+}
+{
+  name: 'Divya',
+  department: 'CSE',
+  marks: 88
+}
+{
+  name: 'Priya',
+  department: 'ISE',
+  marks: 85
+}
+
+========== STUDENT RANKING ==========
+{
+  name: 'Sneha',
+  department: 'ECE',
+  marks: 95
+}
+{
+  name: 'Arjun',
+  department: 'CSE',
+  marks: 92
+}
+{
+  name: 'Divya',
+  department: 'CSE',
+  marks: 88
+}
+{
+  name: 'Priya',
+  department: 'ISE',
+  marks: 85
+}
+{
+  name: 'Rahul',
+  department: 'CSE',
+  marks: 76
+}
+{
+  name: 'Kiran',
+  department: 'ISE',
+  marks: 68
+}
+
+========== AVERAGE MARKS ==========
+{
+  highestMarks: 95,
+  lowestMarks: 68,
+  totalStudents: 6,
+  averageMarks: 84
+}
+
+========== DEPARTMENT-WISE PERFORMANCE ==========
+{
+  studentCount: 1,
+  department: 'ECE',
+  averageMarks: 95
+}
+{
+  studentCount: 3,
+  department: 'CSE',
+  averageMarks: 85.33
+}
+{
+  studentCount: 2,
+  department: 'ISE',
+  averageMarks: 76.5
+}
+
+Student Performance Analysis completed successfully.

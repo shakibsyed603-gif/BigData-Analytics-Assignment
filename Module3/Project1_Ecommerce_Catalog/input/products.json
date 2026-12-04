@@ -1,0 +1,56 @@
+[
+  {
+    "_id": 1,
+    "name": "Laptop",
+    "category": "Electronics",
+    "price": 65000,
+    "brand": "Dell",
+    "specifications": {
+      "processor": "Intel i5",
+      "ram": "16GB",
+      "storage": "512GB SSD"
+    }
+  },
+  {
+    "_id": 2,
+    "name": "Smartphone",
+    "category": "Electronics",
+    "price": 25000,
+    "brand": "Samsung",
+    "specifications": {
+      "display": "AMOLED",
+      "battery": "5000mAh",
+      "camera": "50MP"
+    }
+  },
+  {
+    "_id": 3,
+    "name": "Office Chair",
+    "category": "Furniture",
+    "price": 8500,
+    "brand": "Green Soul",
+    "material": "Mesh",
+    "features": ["Adjustable", "Ergonomic"]
+  },
+  {
+    "_id": 4,
+    "name": "Study Table",
+    "category": "Furniture",
+    "price": 12000,
+    "brand": "WoodCraft",
+    "material": "Engineered Wood",
+    "dimensions": "120x60 cm"
+  },
+  {
+    "_id": 5,
+    "name": "Headphones",
+    "category": "Electronics",
+    "price": 3500,
+    "brand": "Sony",
+    "specifications": {
+      "type": "Wireless",
+      "battery": "30 hours",
+      "noiseCancellation": true
+    }
+  }
+]

@@ -1,0 +1,95 @@
+
+========== INSERT BOOKS ==========
+Inserted 5 books.
+
+========== ALL BOOKS ==========
+{
+  _id: 1,
+  title: 'Introduction to MongoDB',
+  author: 'Andrew Morgan',
+  category: 'Database',
+  price: 450,
+  available: true
+}
+{
+  _id: 2,
+  title: 'Python Programming',
+  author: 'John Smith',
+  category: 'Programming',
+  price: 550,
+  available: true
+}
+{
+  _id: 3,
+  title: 'Data Structures and Algorithms',
+  author: 'Robert Lafore',
+  category: 'Computer Science',
+  price: 650,
+  available: true
+}
+{
+  _id: 4,
+  title: 'Big Data Analytics',
+  author: 'Anil Maheshwari',
+  category: 'Big Data',
+  price: 700,
+  available: false
+}
+{
+  _id: 5,
+  title: 'Machine Learning Basics',
+  author: 'Tom Mitchell',
+  category: 'Artificial Intelligence',
+  price: 600,
+  available: true
+}
+
+========== AVAILABLE BOOKS ==========
+Introduction to MongoDB - Andrew Morgan
+Python Programming - John Smith
+Data Structures and Algorithms - Robert Lafore
+Machine Learning Basics - Tom Mitchell
+
+========== UPDATE BOOK ==========
+Books updated: 1
+
+========== DELETE BOOK ==========
+Books deleted: 1
+
+========== FINAL BOOK COLLECTION ==========
+{
+  _id: 1,
+  title: 'Introduction to MongoDB',
+  author: 'Andrew Morgan',
+  category: 'Database',
+  price: 450,
+  available: true
+}
+{
+  _id: 2,
+  title: 'Python Programming',
+  author: 'John Smith',
+  category: 'Programming',
+  price: 500,
+  available: true
+}
+{
+  _id: 3,
+  title: 'Data Structures and Algorithms',
+  author: 'Robert Lafore',
+  category: 'Computer Science',
+  price: 650,
+  available: true
+}
+{
+  _id: 5,
+  title: 'Machine Learning Basics',
+  author: 'Tom Mitchell',
+  category: 'Artificial Intelligence',
+  price: 600,
+  available: true
+}
+
+Total books remaining: 4
+
+Library Management CRUD operations completed successfully.

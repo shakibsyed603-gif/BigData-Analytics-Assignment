@@ -1,0 +1,38 @@
+[
+  {
+    "_id": 1,
+    "name": "Arjun",
+    "department": "CSE",
+    "marks": 92
+  },
+  {
+    "_id": 2,
+    "name": "Priya",
+    "department": "ISE",
+    "marks": 85
+  },
+  {
+    "_id": 3,
+    "name": "Rahul",
+    "department": "CSE",
+    "marks": 76
+  },
+  {
+    "_id": 4,
+    "name": "Sneha",
+    "department": "ECE",
+    "marks": 95
+  },
+  {
+    "_id": 5,
+    "name": "Kiran",
+    "department": "ISE",
+    "marks": 68
+  },
+  {
+    "_id": 6,
+    "name": "Divya",
+    "department": "CSE",
+    "marks": 88
+  }
+]

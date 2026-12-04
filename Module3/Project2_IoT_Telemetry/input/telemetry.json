@@ -1,0 +1,12 @@
+[
+  {"sensorId":"SENSOR_01","timestamp":"2026-12-04T09:00:00Z","temperature":28.5,"humidity":60},
+  {"sensorId":"SENSOR_01","timestamp":"2026-12-04T09:15:00Z","temperature":29.0,"humidity":62},
+  {"sensorId":"SENSOR_01","timestamp":"2026-12-04T09:30:00Z","temperature":31.5,"humidity":65},
+  {"sensorId":"SENSOR_01","timestamp":"2026-12-04T10:00:00Z","temperature":33.0,"humidity":68},
+  {"sensorId":"SENSOR_01","timestamp":"2026-12-04T10:15:00Z","temperature":34.5,"humidity":70},
+  {"sensorId":"SENSOR_02","timestamp":"2026-12-04T09:00:00Z","temperature":26.0,"humidity":55},
+  {"sensorId":"SENSOR_02","timestamp":"2026-12-04T09:15:00Z","temperature":27.5,"humidity":58},
+  {"sensorId":"SENSOR_02","timestamp":"2026-12-04T09:30:00Z","temperature":28.0,"humidity":60},
+  {"sensorId":"SENSOR_02","timestamp":"2026-12-04T10:00:00Z","temperature":30.0,"humidity":63},
+  {"sensorId":"SENSOR_02","timestamp":"2026-12-04T10:15:00Z","temperature":32.0,"humidity":65}
+]
