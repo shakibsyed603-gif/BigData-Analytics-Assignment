@@ -1,0 +1,20 @@
+BIG DATA ANALYTICS - PROGRAM 1
+ONLINE SHOPPING WEBSITE DATA ANALYSIS
+=============================================
+
+1. STRUCTURED DATA - CUSTOMER CSV
+Total customers: 6
+Average age of Gold members: 26.67
+Average age of Silver members: 25.00
+
+2. SEMI-STRUCTURED DATA - TRANSACTION JSON
+Total transactions: 3
+Transaction 1001: SAVE10
+Transaction 1002: No coupon
+Transaction 1003: FESTIVE20
+
+3. UNSTRUCTURED DATA - PRODUCT REVIEWS
+Positive word count: 6
+Negative word count: 3
+
+Analysis completed successfully.

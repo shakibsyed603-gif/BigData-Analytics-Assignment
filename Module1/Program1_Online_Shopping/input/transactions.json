@@ -1,0 +1,22 @@
+[
+  {
+    "transaction_id": 1001,
+    "customer_id": 101,
+    "amount": 2500,
+    "items": ["Laptop", "Mouse"],
+    "coupon": "SAVE10"
+  },
+  {
+    "transaction_id": 1002,
+    "customer_id": 102,
+    "amount": 1200,
+    "items": ["Headphones"]
+  },
+  {
+    "transaction_id": 1003,
+    "customer_id": 103,
+    "amount": 3500,
+    "items": ["Smartphone"],
+    "coupon": "FESTIVE20"
+  }
+]
