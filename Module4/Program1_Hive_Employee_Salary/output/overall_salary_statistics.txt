@@ -1,0 +1,15 @@
+OVERALL EMPLOYEE SALARY STATISTICS
+==================================
+
+Database: employee_salary_db
+Table: employees
+Execution Engine: MapReduce
+
+Total Employees: 10
+Average Salary: 55300.00
+Highest Salary: 75000.00
+Lowest Salary: 40000.00
+
+YARN Application: application_1796397257266_0007
+MapReduce Status: SUCCESS
+Execution Status: SUCCESS

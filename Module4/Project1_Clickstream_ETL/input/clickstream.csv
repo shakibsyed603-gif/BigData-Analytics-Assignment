@@ -1,0 +1,16 @@
+event_id,user_id,session_id,timestamp,page,event_type,device
+E001,U101,S001,2026-12-01T09:00:00,/home,page_view,mobile
+E002,U101,S001,2026-12-01T09:02:00,/products,page_view,mobile
+E003,U101,S001,2026-12-01T09:04:00,/products/laptop,click,mobile
+E004,U102,S002,2026-12-01T09:10:00,/home,page_view,desktop
+E005,U102,S002,2026-12-01T09:12:00,/about,page_view,desktop
+E006,U103,S003,2026-12-01T10:00:00,/home,page_view,tablet
+E007,U103,S003,2026-12-01T10:03:00,/products,page_view,tablet
+E008,U104,S004,2026-12-01T10:15:00,/home,page_view,mobile
+E009,U104,S004,2026-12-01T10:17:00,/cart,click,mobile
+E010,U105,S005,2026-12-01T11:00:00,/home,page_view,desktop
+E011,U105,S005,2026-12-01T11:02:00,/products,page_view,desktop
+E012,U105,S005,2026-12-01T11:05:00,/cart,page_view,desktop
+E013,U106,S006,2026-12-01T11:30:00,/home,page_view,mobile
+E014,U106,S006,2026-12-01T11:32:00,/login,click,mobile
+E015,U107,S007,2026-12-01T12:00:00,/home,page_view,tablet

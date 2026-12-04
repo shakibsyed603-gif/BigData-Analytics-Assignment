@@ -1,0 +1,10 @@
+MONTHLY SALES ANALYSIS
+=====================
+
+Month      Transactions    Quantity    Revenue
+2026-11    5               9            159000.00
+2026-12    7               14           118000.00
+
+Total Transactions: 12
+Total Quantity Sold: 23
+Total Revenue: 277000.00

@@ -1,0 +1,19 @@
+HIVE EMPLOYEE SALARY ANALYSIS
+=============================
+
+Hive Version: 4.1.0
+Hadoop Version: 3.4.2
+Execution Engine: MapReduce
+
+Employee Records Displayed: 10
+Department-wise Analysis: SUCCESS
+Overall Salary Statistics: SUCCESS
+
+Department Analysis Jobs:
+job_1796397257266_0008 - SUCCESS
+job_1796397257266_0009 - SUCCESS
+
+Overall Statistics Job:
+job_1796397257266_0010 - SUCCESS
+
+Final Execution Status: SUCCESS

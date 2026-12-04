@@ -1,0 +1,21 @@
+HIVE EMPLOYEE SALARY ANALYSIS
+=============================
+
+Database: employee_salary_db
+Table: employees
+Execution Engine: MapReduce
+Total Employees: 10
+
+DEPARTMENT-WISE SALARY ANALYSIS
+--------------------------------
+Department | Employees | Average Salary | Highest Salary | Lowest Salary
+
+Finance    | 2         | 48500.00       | 52000.00       | 45000.00
+HR         | 2         | 55000.00       | 68000.00       | 42000.00
+IT         | 4         | 59000.00       | 75000.00       | 48000.00
+Sales      | 2         | 55000.00       | 70000.00       | 40000.00
+
+EXECUTION STATUS: SUCCESS
+MapReduce Stage 1: SUCCESS
+MapReduce Stage 2: SUCCESS
+Total Result Rows: 4

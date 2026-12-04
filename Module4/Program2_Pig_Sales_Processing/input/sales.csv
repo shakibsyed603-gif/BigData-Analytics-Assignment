@@ -1,0 +1,11 @@
+transaction_id,product,category,quantity,unit_price,region
+T001,Laptop,Electronics,2,55000,South
+T002,Mobile,Electronics,5,15000,North
+T003,Chair,Furniture,4,2500,South
+T004,Table,Furniture,2,7000,East
+T005,Headphones,Electronics,10,1200,West
+T006,Keyboard,Electronics,6,800,South
+T007,Desk,Furniture,3,5000,North
+T008,Monitor,Electronics,3,12000,East
+T009,Sofa,Furniture,1,18000,West
+T010,Mouse,Electronics,8,500,South

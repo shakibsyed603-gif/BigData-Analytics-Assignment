@@ -1,0 +1,11 @@
+CATEGORY-WISE SALES ANALYSIS
+============================
+
+Category       Transactions    Quantity    Revenue
+Accessories    3               9            18000.00
+Electronics    5               6            210000.00
+Furniture      4               8            49000.00
+
+Total Transactions: 12
+Total Quantity Sold: 23
+Total Revenue: 277000.00

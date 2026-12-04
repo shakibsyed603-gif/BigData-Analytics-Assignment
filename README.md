@@ -11,7 +11,7 @@ of the Big Data Analytics course.
 | Module 1 | Data Types and Databases | Completed |
 | Module 2 | HDFS and MapReduce | Completed |
 | Module 3 | MongoDB | Completed |
-| Module 4 | Apache Pig and Hive | Upcoming |
+| Module 4 | Hive and Pig Data Processing | Completed |
 | Module 5 | Apache Spark | Upcoming |
 
 ## Repository Structure
@@ -21,7 +21,7 @@ of the Big Data Analytics course.
 - Module2: HDFS, MapReduce and Telecom CDR Analytics.
 - Module3: MongoDB, CRUD operations, aggregation,
   indexing, IoT telemetry and ACID transactions.
-- Module4: Hive and Pig practicals.
+- Module4: Hive SQL analytics, Pig processing, Hadoop Streaming clickstream ETL and Retail Data Warehousing.
 - Module5: Apache Spark practicals.
 
 Each module contains source code, input datasets,
