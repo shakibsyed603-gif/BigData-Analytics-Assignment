@@ -1,0 +1,5 @@
+Department: Computer Science and Engineering
+Course: Big Data Analytics
+Assignment: Introduction to Hadoop HDFS
+Student: Rahul
+Semester: 5

@@ -5,3 +5,10 @@ venv/
 .env
 *.log
 .DS_Store
+
+# Generated Java build files
+build/
+*.class
+
+# Include Telecom CDR input datasets
+!Module2/Project_Telecom_CDR_Analytics/input/*.log

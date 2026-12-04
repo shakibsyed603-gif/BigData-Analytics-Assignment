@@ -1,0 +1,32 @@
+======================================
+UNIVERSITY ASSIGNMENTS - HDFS PRACTICAL
+======================================
+
+1. CREATING DIRECTORIES
+
+2. UPLOADING FILES
+
+3. LISTING HDFS FILES
+drwxr-xr-x   - syed_shakib_ali supergroup          0 2026-12-04 14:57 /user/syed_shakib_ali/university_assignments/CSE
+-rw-r--r--   1 syed_shakib_ali supergroup        139 2026-12-04 14:57 /user/syed_shakib_ali/university_assignments/CSE/CSE_assignment.txt
+drwxr-xr-x   - syed_shakib_ali supergroup          0 2026-12-04 14:57 /user/syed_shakib_ali/university_assignments/ECE
+-rw-r--r--   1 syed_shakib_ali supergroup        147 2026-12-04 14:57 /user/syed_shakib_ali/university_assignments/ECE/ECE_assignment.txt
+-rw-r--r--   1 syed_shakib_ali supergroup         27 2026-12-04 14:57 /user/syed_shakib_ali/university_assignments/ECE/temporary_draft.txt
+drwxr-xr-x   - syed_shakib_ali supergroup          0 2026-12-04 14:57 /user/syed_shakib_ali/university_assignments/ISE
+-rw-r--r--   1 syed_shakib_ali supergroup        147 2026-12-04 14:57 /user/syed_shakib_ali/university_assignments/ISE/ISE_assignment.txt
+
+4. RENAMING ISE ASSIGNMENT
+
+5. DELETING TEMPORARY FILE
+Deleted /user/syed_shakib_ali/university_assignments/ECE/temporary_draft.txt
+
+6. DOWNLOADING CSE ASSIGNMENT
+
+7. DOWNLOADED FILE CONTENT
+Department: Computer Science and Engineering
+Course: Big Data Analytics
+Assignment: Introduction to Hadoop HDFS
+Student: Rahul
+Semester: 5
+
+HDFS PRACTICAL COMPLETED SUCCESSFULLY

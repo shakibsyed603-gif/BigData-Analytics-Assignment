@@ -9,7 +9,7 @@ of the Big Data Analytics course.
 | Module | Description | Status |
 |---|---|---|
 | Module 1 | Data Types and Databases | Completed |
-| Module 2 | HDFS and MapReduce | Upcoming |
+| Module 2 | HDFS and MapReduce | Completed |
 | Module 3 | MongoDB | Upcoming |
 | Module 4 | Apache Pig and Hive | Upcoming |
 | Module 5 | Apache Spark | Upcoming |

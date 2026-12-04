@@ -1,0 +1,4 @@
+#ai	2
+#bigdata	4
+#hadoop	2
+#machinelearning	1

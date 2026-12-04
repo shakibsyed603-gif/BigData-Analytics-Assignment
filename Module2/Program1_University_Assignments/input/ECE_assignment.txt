@@ -1,0 +1,5 @@
+Department: Electronics and Communication Engineering
+Course: Computer Networks
+Assignment: Network Communication Basics
+Student: Anil
+Semester: 5

@@ -1,0 +1,5 @@
+Department: Information Science and Engineering
+Course: Database Management Systems
+Assignment: SQL and NoSQL Databases
+Student: Priya
+Semester: 5
