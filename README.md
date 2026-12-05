@@ -12,7 +12,7 @@ of the Big Data Analytics course.
 | Module 2 | HDFS and MapReduce | Completed |
 | Module 3 | MongoDB | Completed |
 | Module 4 | Hive and Pig Data Processing | Completed |
-| Module 5 | Apache Spark | Upcoming |
+| Module 5 | Apache Spark and PySpark | Completed |
 
 ## Repository Structure
 
@@ -22,7 +22,7 @@ of the Big Data Analytics course.
 - Module3: MongoDB, CRUD operations, aggregation,
   indexing, IoT telemetry and ACID transactions.
 - Module4: Hive SQL analytics, Pig processing, Hadoop Streaming clickstream ETL and Retail Data Warehousing.
-- Module5: Apache Spark practicals.
+- Module5: Apache Spark batch analytics, Structured Streaming fraud detection, PageRank and TF-IDF search ranking.
 
 Each module contains source code, input datasets,
 execution outputs and documentation.
@@ -31,7 +31,8 @@ execution outputs and documentation.
 
 - Ubuntu 26.04 LTS
 - Java 17
-- Python 3
+- Python 3.14
+- Apache Spark 4.1.3 / PySpark 4.1.3
 - MySQL 8.4
 - MongoDB 9.0
 - Hadoop 3.4.2

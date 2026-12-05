@@ -1,0 +1,63 @@
+WARNING: Using incubator modules: jdk.incubator.vector
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+26/12/05 02:11:45 WARN Utils: Your hostname, LAPTOP-VV361M9M, resolves to a loopback address: 127.0.1.1; using 10.255.255.254 instead (on interface lo)
+26/12/05 02:11:45 WARN Utils: Set SPARK_LOCAL_IP if you need to bind to another address
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+26/12/05 02:11:46 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+
+========== WEBSITE VISIT DATA ==========
++--------+-------+---------+-------------------+
+|visit_id|user_id|page_url |visit_time         |
++--------+-------+---------+-------------------+
+|1       |U101   |/home    |2026-12-01 09:00:00|
+|2       |U102   |/products|2026-12-01 09:05:00|
+|3       |U103   |/home    |2026-12-01 09:10:00|
+|4       |U104   |/about   |2026-12-01 09:15:00|
+|5       |U105   |/products|2026-12-01 09:20:00|
+|6       |U106   |/contact |2026-12-01 09:25:00|
+|7       |U101   |/home    |2026-12-01 09:30:00|
+|8       |U102   |/products|2026-12-01 09:35:00|
+|9       |U103   |/blog    |2026-12-01 09:40:00|
+|10      |U104   |/home    |2026-12-01 09:45:00|
+|11      |U105   |/products|2026-12-01 09:50:00|
+|12      |U106   |/services|2026-12-01 09:55:00|
+|13      |U107   |/home    |2026-12-01 10:00:00|
+|14      |U108   |/products|2026-12-01 10:05:00|
+|15      |U109   |/blog    |2026-12-01 10:10:00|
+|16      |U110   |/contact |2026-12-01 10:15:00|
+|17      |U111   |/home    |2026-12-01 10:20:00|
+|18      |U112   |/products|2026-12-01 10:25:00|
+|19      |U113   |/services|2026-12-01 10:30:00|
+|20      |U114   |/home    |2026-12-01 10:35:00|
++--------+-------+---------+-------------------+
+
+
+========== PAGE VISIT COUNTS ==========
++---------+------------+
+| page_url|total_visits|
++---------+------------+
+|    /home|           7|
+|/products|           6|
+|    /blog|           2|
+| /contact|           2|
+|/services|           2|
+|   /about|           1|
++---------+------------+
+
+
+========== TOP 5 MOST VISITED PAGES ==========
++---------+------------+
+| page_url|total_visits|
++---------+------------+
+|    /home|           7|
+|/products|           6|
+|    /blog|           2|
+| /contact|           2|
+|/services|           2|
++---------+------------+
+
+
+========== TOTAL WEBSITE VISITS ==========
+Total visits: 20

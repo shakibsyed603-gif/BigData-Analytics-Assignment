@@ -1,0 +1,8 @@
+doc_id,title,body,outlinks
+D1,Apache Spark,Apache Spark is a distributed computing framework for big data processing and analytics,D2|D3|D4
+D2,Big Data Analytics,Big data analytics uses distributed systems to process large datasets,D1|D3
+D3,Machine Learning,Machine learning uses data and algorithms to build predictive models,D2|D4
+D4,Hadoop Ecosystem,Apache Hadoop provides distributed storage and processing for big data,D1|D2
+D5,Python Programming,Python is a programming language used for data science and machine learning,
+D6,Data Science,Data science combines statistics programming and machine learning for data analysis,D3|D5
+D7,Cloud Computing,Cloud computing provides scalable infrastructure for distributed applications,D1|D4

@@ -1,0 +1,8 @@
+{"transaction_id":"T001","card_id":"C100","customer_id":"U101","amount":650.0,"city":"Bengaluru","event_time":"2026-12-05T09:00:00"}
+{"transaction_id":"T002","card_id":"C100","customer_id":"U101","amount":500.0,"city":"Mumbai","event_time":"2026-12-05T09:03:00"}
+{"transaction_id":"T003","card_id":"C200","customer_id":"U102","amount":100.0,"city":"Davangere","event_time":"2026-12-05T09:01:00"}
+{"transaction_id":"T004","card_id":"C200","customer_id":"U102","amount":150.0,"city":"Davangere","event_time":"2026-12-05T09:04:00"}
+{"transaction_id":"T005","card_id":"C300","customer_id":"U103","amount":700.0,"city":"Mysuru","event_time":"2026-12-05T09:02:00"}
+{"transaction_id":"T006","card_id":"C400","customer_id":"U104","amount":300.0,"city":"Hubballi","event_time":"2026-12-05T09:01:00"}
+{"transaction_id":"T007","card_id":"C400","customer_id":"U104","amount":400.0,"city":"Pune","event_time":"2026-12-05T09:04:00"}
+{"transaction_id":"T008","card_id":"C500","customer_id":"U105","amount":250.0,"city":"Bengaluru","event_time":"2026-12-05T09:05:00"}

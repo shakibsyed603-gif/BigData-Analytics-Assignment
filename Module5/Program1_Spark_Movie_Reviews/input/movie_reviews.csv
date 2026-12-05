@@ -1,0 +1,13 @@
+review_id,movie_title,review_text,sentiment
+1,Inception,Amazing movie with brilliant visuals,positive
+2,Inception,Confusing story but excellent direction,positive
+3,Inception,Boring and difficult to understand,negative
+4,Interstellar,Beautiful story and emotional music,positive
+5,Interstellar,Outstanding performances and visuals,positive
+6,Interstellar,Too slow and disappointing,negative
+7,Titanic,Wonderful romantic movie,positive
+8,Titanic,Poor pacing and weak screenplay,negative
+9,Avatar,Fantastic visuals and great experience,positive
+10,Avatar,Uninteresting characters and boring plot,negative
+11,Joker,Excellent acting and powerful story,positive
+12,Joker,Dark but poorly paced,negative
